@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  font: normal 1rem arial;
+}
+
+body {
+  background-color: rgb(201, 205, 209);
+  padding: 1rem;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: auto auto;
+  grid-template-rows: auto auto auto auto auto;
+  grid-template-areas: "header header" "home home" "sobre servicos" "depoimento depoimento" "footer footer";
+}
+
+header {
+  grid-area: header;
+}
+
+.home {
+  grid-area: home;
+  width: 100%;
+}
+
+.depoimentos {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr;
+  gap: 2rem;
+  grid-area: depoimento;
+}
+
+.contato {
+  display: flex;
+  flex-direction: column;
+  grid-area: footer;
+}
+
+.sobre {
+  display: flex;
+  flex-direction: column;
+  grid-area: sobre;
+  justify-content: space-between;
+}
+
+.btn {
+  background-color: orangered;
+  border: none;
+  border-radius: 0.5rem;
+  color: white;
+  padding: 0.5rem 0;
+  width: 100%;
+}
+
+.btn--vazado {
+  border: solid 0.15rem orangered;
+  background-color: rgba(255, 255, 255, 0);
+  color: orangered;
+}
+
+.menu {
+  font: normal 1rem arial;
+  color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  padding: 0;
+}
+.menu.menu__button {
+  margin: 0 1rem;
+}
+.menu.menu__button--active {
+  font-weight: bold;
+  color: white;
+  background-color: orangered;
+  border-radius: 0;
+  padding: 1rem 2rem;
+}
+
+.depoimentos--p {
+  margin-bottom: 0;
+}
+
+.titulo {
+  font: bold 1.2rem arial;
+}
+
+.subtitulo {
+  font: normal 1rem arial;
+  margin: 1rem 0 1rem 0;
+}
+
+p {
+  font: normal 1rem arial;
+  color: gray;
+  margin: 1rem 0;
+}
+
+h6 {
+  color: gray;
+  font: italic 0.8rem arial;
+}
+
+.titulo--centralizado {
+  display: flex;
+  justify-content: center;
+}
+
+.caixa {
+  padding: 1rem;
+  background-color: white;
+  border-radius: 0.5rem;
+}
+
+input {
+  padding: 0.5rem 1rem;
+  background-color: rgba(128, 128, 128, 0.2);
+  border-radius: 0.5rem;
+  margin: 0 2rem 0 0.5rem;
+  border: none;
+  width: 100%;
+}
+
+img {
+  display: flex;
+  width: 100%;
+  border-radius: 0.5rem;
+}
+
+.depoimentos--p {
+  margin-bottom: 0;
+}
+
+form {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+/*# sourceMappingURL=style.css.map */

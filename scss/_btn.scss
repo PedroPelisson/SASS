@@ -1,0 +1,17 @@
+// botões
+@use 'variaveis';
+
+.btn {
+    background-color: variaveis.$buttonbgcolor;
+    border: none;
+    border-radius: variaveis.$radious-padrao;
+    color: white;
+    padding: calc(variaveis.$paddding-padrao/2) 0;
+    width: 100%;
+}
+
+.btn--vazado {
+    border: solid 0.15rem variaveis.$buttonbgcolor;
+    background-color: rgba(255, 255, 255, 0);
+    color: variaveis.$buttonbgcolor;
+}

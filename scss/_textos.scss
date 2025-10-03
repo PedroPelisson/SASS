@@ -1,0 +1,30 @@
+@use 'variaveis';
+
+.depoimentos--p {
+    margin-bottom: 0;
+}
+
+.titulo {
+    font: variaveis.$font-titulo;
+}
+
+.subtitulo {
+    font: variaveis.$font-textocorrido;
+    margin: calc(variaveis.$margin-padrao) 0 variaveis.$margin-padrao 0;
+}
+
+p {
+    font: variaveis.$font-textocorrido;
+    color: variaveis.$paragraphcolor;
+    margin: variaveis.$margin-padrao 0;
+}
+
+h6 {
+    color: variaveis.$paragraphcolor;
+    font: variaveis.$font-cidade;
+}
+
+.titulo--centralizado {
+    display: flex;
+    justify-content: center;
+}

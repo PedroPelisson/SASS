@@ -1,0 +1,34 @@
+@use 'base';
+@use 'btn';
+@use 'menu';
+@use 'mixins';
+@use 'textos';
+@use 'variaveis';
+
+.caixa {
+    @include mixins.caixa;
+}
+
+input {
+    @include mixins.input;
+    border: none;
+    width: 100%;
+}
+
+img {
+    display: flex;
+    width: 100%;
+    border-radius: variaveis.$radious-padrao;
+}
+
+.depoimentos--p {
+    margin-bottom: 0;
+}
+
+form {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    align-items: center;
+    margin-top: variaveis.$margin-padrao;
+}

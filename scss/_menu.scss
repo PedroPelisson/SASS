@@ -1,0 +1,25 @@
+@use 'variaveis';
+
+.menu {
+    font: variaveis.$font-textocorrido;
+    color: variaveis.$fontcolor;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    padding: 0;
+
+    &.menu__button {
+        margin: 0 variaveis.$paddding-padrao;
+    }
+
+    &.menu__button--active {
+        font-weight: bold;
+        color: white;
+        background-color: variaveis.$buttonbgcolor;
+        border-radius: 0;
+        padding: variaveis.$paddding-padrao calc(variaveis.$paddding-padrao*2);
+    }
+}
+

@@ -1,0 +1,17 @@
+// cards com padding, radious, e box shadow
+// form
+
+@use 'variaveis';
+
+@mixin caixa {
+    padding: variaveis.$paddding-padrao;
+    background-color: variaveis.$cardbgcolor;
+    border-radius: variaveis.$radious-padrao;
+}
+
+@mixin input {
+    padding: calc(variaveis.$paddding-padrao/2) variaveis.$paddding-padrao;
+    background-color: rgba(128, 128, 128, 0.2);
+    border-radius: variaveis.$radious-padrao;
+    margin: 0 calc(variaveis.$margin-padrao*2) 0 calc(variaveis.$margin-padrao/2);
+}
